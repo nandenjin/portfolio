@@ -1,6 +1,8 @@
 <!--
 DRAFT: 公開前に確認すること
 - TODO: 英語の展覧会名は仮訳（公式の英語表記は見つからなかった）
+  候補: (1) Born of the Earth, Drifting Away / (2) From the Land, and Away / (3) Born from the Ground, Set Adrift
+  公式の英語表記があればそれを優先する
 - TODO: サムネイルは YouTube の自動サムネイル（maxresdefault）。表示を確認するか、現場写真に差し替える
 - TODO: 設営写真（天吊り台座、吊り元、投影の様子など）を追加する
 - TODO: 投影に使ったプロジェクターや再生機器・音響の最終構成を確認して、担当内容の書き方を調整する
