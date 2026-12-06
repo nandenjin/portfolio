@@ -3,7 +3,7 @@ DRAFT: 公開前に確認すること
 - 書き方は本人の SNS 投稿（X / Facebook / Instagram、2026-12）の「メディア機器の展示施工」に合わせた。展示をすすめる一文は本人の指示で入れていない。展覧会ページは本文内のリンク、投稿へのリンクは文末に添えた
 - 英語の展覧会名・会場名は、たみやま公式サイト英語版の展覧会ページの表記に合わせた
 - 設営映像のリンクは本人から受け取ったもの（2026-12-06）
-- TODO: サムネイルは YouTube の自動サムネイル（maxresdefault）。表示を確認するか、現場写真に差し替える
+- サムネイル（thumbnail.jpg）は、本人の Instagram 投稿のスクリーンショットから映像部分を切り出したもの。可能なら動画から書き出した静止画に差し替える
 - TODO: 設営写真（天吊り台座、吊り元、投影の様子など）を追加する
 - TODO: 投影に使ったプロジェクターや再生機器・音響の最終構成を確認して、担当内容の書き方を調整する
 - TODO: クレジット（主催、設営スタッフ、映像の撮影）を記載するか決める
@@ -45,7 +45,7 @@ My work included:
 
 設営の様子 / Installation footage
 
-[![](https://i.ytimg.com/vi/gfpNw_J1c_Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=gfpNw_J1c_Q)
+[![](/items/tamiyama-misaki/thumbnail.jpg)](https://www.youtube.com/watch?v=gfpNw_J1c_Q)
 
 [X](https://x.com/nandenjin/status/2129454796558213200) / [Facebook](https://www.facebook.com/reel/1472012821090018) / [Instagram](https://www.instagram.com/reel/DgmKAuDTZ0H/)
 
@@ -89,9 +89,15 @@ My work included:
     "exhibition"
   ],
   "image": [
-    "https://i.ytimg.com/vi/gfpNw_J1c_Q/maxresdefault.jpg"
+    "/items/tamiyama-misaki/thumbnail.jpg"
   ],
   "url": "/items/tamiyama-misaki/index.md",
-  "mainEntityOfPage": "/items/tamiyama-misaki/index.md"
+  "mainEntityOfPage": "/items/tamiyama-misaki/index.md",
+  "mentions": [
+    {
+      "@type": "Thing",
+      "url": "/items/tamiyama-misaki/thumbnail.jpg"
+    }
+  ]
 }
 </script>
