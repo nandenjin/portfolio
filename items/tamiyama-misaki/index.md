@@ -1,7 +1,7 @@
 <!--
 DRAFT: 公開前に確認すること
+- 書き方は本人の SNS 投稿（X / Facebook / Instagram、2026-12）の「メディア機器の展示施工」に合わせた
 - 英語の展覧会名・会場名は、たみやま公式サイト英語版の展覧会ページの表記に合わせた
-- TODO: 本人のSNS投稿での表記・取り上げ方に合わせて、タイトルと本文を調整する（投稿文を確認待ち）
 - 設営映像のリンクは本人から受け取ったもの（2026-12-06）
 - TODO: サムネイルは YouTube の自動サムネイル（maxresdefault）。表示を確認するか、現場写真に差し替える
 - TODO: 設営写真（天吊り台座、吊り元、投影の様子など）を追加する
@@ -11,20 +11,25 @@ DRAFT: 公開前に確認すること
 - TODO: Works の一覧に載せる場合は works.md に追加する
 -->
 
-つくば市の新しい公立文化施設「つくばアートスタジオたみやま」のプレオープン展「地から生まれ、離れて 三崎大地展」（2026年12月1日〜2027年1月11日、2Fギャラリー）で、映像展示の設営を担当しました。
+つくばアートスタジオたみやま プレオープン「地から生まれ、離れて 三崎大地展」で、メディア機器の展示施工を担当しました。
 
-三崎大地は、採集した植物や漂流物などを素材にモビール（動く彫刻）を制作する作家です。本展では、たみやまが位置するつくば市北部を起点に、水田、河川、海へと繋がる水の流れのフィールドワークから生まれた作品が展示されています。展示空間には、モビールの素材を集めるフィールドワークの映像が紗幕に投影されます。プロジェクターの光の軌道上には吊り型のモビールが配置され、光がモビールを照らしてスクリーンに影を落とします。
+三崎大地は、採集した植物や漂流物などを素材にモビール（動く彫刻）を制作する作家です。本展では、たみやまが位置するつくば市北部を起点に、水田、河川、海へと繋がる水の流れのフィールドワークから生まれた作品が展示されました。展示空間には、モビールの素材を集めるフィールドワークの映像が紗幕に投影されます。プロジェクターの光の軌道上には吊り型のモビールが配置され、光がモビールを照らしてスクリーンに影を落とします。作家によって丁寧に調整された、繊細な展示空間です。
 
 担当した内容は以下のとおりです。
 
 - プロジェクターの吊り込み計画（可動壁レールやダクトレールの耐荷重、吊り点の位置の検討）
 - プロジェクター天吊り台座の設計・製作（加工を含み、組立済みで納品）と、L字アングル材による吊り元の仮設
-- 吊り金具・ワイヤー・取付金物・電源配線部材の調達と設営
+- 吊り金具・ワイヤー・取付金物・電源配線部材の調達と施工
 - 映像・音響の再生機器まわりのケーブル類の調達と配線
 
-I handled the installation of the video display for "Daichi Misaki Exhibition: Of the Land, Off the Ground" (December 1, 2026 – January 11, 2027, 2F Gallery), a pre-opening exhibition at Tsukuba Art Studio Tamiyama, a new public cultural facility in Tsukuba City.
+「地から生まれ、離れて 三崎大地展」
 
-Daichi Misaki is an artist who makes mobiles (kinetic sculptures) from collected plants, driftwood and other found materials. The exhibition presents works born from his fieldwork following the flow of water from northern Tsukuba, where Tamiyama is located, through rice paddies and rivers to the sea. In the gallery, footage of the fieldwork in which the artist collects materials for his mobiles is projected onto a gauze screen. Hanging mobiles are placed in the path of the projector's light, so that the light falls on the mobiles and casts their shadows onto the screen.
+- 会期：2026年12月1日（火）〜2027年1月11日（月・祝）
+- 会場：つくばアートスタジオたみやま 2F ギャラリー
+
+I handled the installation of the media equipment for "Daichi Misaki Exhibition: Of the Land, Off the Ground," a pre-opening exhibition at Tsukuba Art Studio Tamiyama.
+
+Daichi Misaki is an artist who makes mobiles (kinetic sculptures) from collected plants, driftwood and other found materials. The exhibition presented works born from his fieldwork following the flow of water from northern Tsukuba, where Tamiyama is located, through rice paddies and rivers to the sea. In the gallery, footage of the fieldwork in which the artist collects materials for his mobiles is projected onto a gauze screen. Hanging mobiles are placed in the path of the projector's light, so that the light falls on the mobiles and casts their shadows onto the screen. The result is a delicate space, carefully tuned by the artist.
 
 My work included:
 
@@ -33,13 +38,19 @@ My work included:
 - Procuring and installing the hanging hardware, wires, fittings and power cabling
 - Procuring and wiring the cables for the video and audio playback equipment
 
+"Daichi Misaki Exhibition: Of the Land, Off the Ground"
+
+- Dates: December 1, 2026 – January 11, 2027
+- Venue: 2F Gallery, Tsukuba Art Studio Tamiyama
+
 設営の様子 / Installation footage
 
 [![](https://i.ytimg.com/vi/gfpNw_J1c_Q/maxresdefault.jpg)](https://www.youtube.com/watch?v=gfpNw_J1c_Q)
 
 ## Resources
 
-- [つくばアートスタジオたみやま プレオープンのお知らせ / Tsukuba Art Studio Tamiyama: Pre-opening](https://tsukuba-tamiyama.jp/news/preplay-202610)
+- [地から生まれ、離れて 三崎大地展 - つくばアートスタジオたみやま](https://tsukuba-tamiyama.jp/events/misaki-20261201-20270111)
+- [Daichi Misaki Exhibition: Of the Land, Off the Ground - Tsukuba Art Studio Tamiyama](https://tsukuba-tamiyama.jp/en/events/misaki-20261201-20270111)
 
 <script type="application/ld+json">
 {
@@ -47,21 +58,21 @@ My work included:
   "@type": "CreativeWork",
   "name": [
     {
-      "@value": "「地から生まれ、離れて 三崎大地展」映像展示設営",
+      "@value": "地から生まれ、離れて 三崎大地展",
       "@language": "ja"
     },
     {
-      "@value": "Video Installation for \"Daichi Misaki Exhibition: Of the Land, Off the Ground\"",
+      "@value": "Daichi Misaki Exhibition: Of the Land, Off the Ground",
       "@language": "en"
     }
   ],
   "description": [
     {
-      "@value": "つくばアートスタジオたみやまのプレオープン展「地から生まれ、離れて 三崎大地展」で、プロジェクターの吊り込み計画、天吊り台座の設計・製作、吊り金具や配線部材の調達など、映像展示の設営を担当しました。",
+      "@value": "つくばアートスタジオたみやま プレオープン「地から生まれ、離れて 三崎大地展」で、メディア機器の展示施工を担当しました。プロジェクターの吊り込み計画、天吊り台座の設計・製作、吊り金具や配線部材の調達と施工を行いました。",
       "@language": "ja"
     },
     {
-      "@value": "I handled the installation of the video display for the pre-opening exhibition \"Daichi Misaki Exhibition: Of the Land, Off the Ground\" at Tsukuba Art Studio Tamiyama, from planning the projector rigging and fabricating its ceiling mount to procuring the hanging hardware and cabling.",
+      "@value": "I handled the installation of the media equipment for \"Daichi Misaki Exhibition: Of the Land, Off the Ground,\" a pre-opening exhibition at Tsukuba Art Studio Tamiyama, from planning the projector rigging and fabricating its ceiling mount to procuring and installing the hanging hardware and cabling.",
       "@language": "en"
     }
   ],
