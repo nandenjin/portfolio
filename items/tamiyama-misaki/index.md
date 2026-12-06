@@ -1,8 +1,8 @@
 <!--
 DRAFT: 公開前に確認すること
-- TODO: 英語の展覧会名は仮訳（公式の英語表記は見つからなかった）
-  候補: (1) Born of the Earth, Drifting Away / (2) From the Land, and Away / (3) Born from the Ground, Set Adrift
-  公式の英語表記があればそれを優先する
+- 英語の展覧会名・会場名は、たみやま公式サイト英語版の展覧会ページの表記に合わせた
+- TODO: 本人のSNS投稿での表記・取り上げ方に合わせて、タイトルと本文を調整する（投稿文を確認待ち）
+- 設営映像のリンクは本人から受け取ったもの（2026-12-06）
 - TODO: サムネイルは YouTube の自動サムネイル（maxresdefault）。表示を確認するか、現場写真に差し替える
 - TODO: 設営写真（天吊り台座、吊り元、投影の様子など）を追加する
 - TODO: 投影に使ったプロジェクターや再生機器・音響の最終構成を確認して、担当内容の書き方を調整する
@@ -11,7 +11,7 @@ DRAFT: 公開前に確認すること
 - TODO: Works の一覧に載せる場合は works.md に追加する
 -->
 
-つくば市の新しい公立文化施設「つくばアートスタジオたみやま」のプレオープン展「地から生まれ、離れて 三崎大地展」（2026年12月1日〜2027年1月11日）で、映像展示の設営を担当しました。
+つくば市の新しい公立文化施設「つくばアートスタジオたみやま」のプレオープン展「地から生まれ、離れて 三崎大地展」（2026年12月1日〜2027年1月11日、2Fギャラリー）で、映像展示の設営を担当しました。
 
 三崎大地は、採集した植物や漂流物などを素材にモビール（動く彫刻）を制作する作家です。本展では、たみやまが位置するつくば市北部を起点に、水田、河川、海へと繋がる水の流れのフィールドワークから生まれた作品が展示されています。展示空間には、モビールの素材を集めるフィールドワークの映像が紗幕に投影されます。プロジェクターの光の軌道上には吊り型のモビールが配置され、光がモビールを照らしてスクリーンに影を落とします。
 
@@ -22,7 +22,7 @@ DRAFT: 公開前に確認すること
 - 吊り金具・ワイヤー・取付金物・電源配線部材の調達と設営
 - 映像・音響の再生機器まわりのケーブル類の調達と配線
 
-I handled the installation of the video display for "Born of the Ground, Drifting Away: Daichi Misaki Exhibition" (December 1, 2026 – January 11, 2027), a pre-opening exhibition at Tsukuba Art Studio Tamiyama, a new public cultural facility in Tsukuba City.
+I handled the installation of the video display for "Daichi Misaki Exhibition: Of the Land, Off the Ground" (December 1, 2026 – January 11, 2027, 2F Gallery), a pre-opening exhibition at Tsukuba Art Studio Tamiyama, a new public cultural facility in Tsukuba City.
 
 Daichi Misaki is an artist who makes mobiles (kinetic sculptures) from collected plants, driftwood and other found materials. The exhibition presents works born from his fieldwork following the flow of water from northern Tsukuba, where Tamiyama is located, through rice paddies and rivers to the sea. In the gallery, footage of the fieldwork in which the artist collects materials for his mobiles is projected onto a gauze screen. Hanging mobiles are placed in the path of the projector's light, so that the light falls on the mobiles and casts their shadows onto the screen.
 
@@ -51,7 +51,7 @@ My work included:
       "@language": "ja"
     },
     {
-      "@value": "Video Installation for \"Born of the Ground, Drifting Away: Daichi Misaki Exhibition\"",
+      "@value": "Video Installation for \"Daichi Misaki Exhibition: Of the Land, Off the Ground\"",
       "@language": "en"
     }
   ],
@@ -61,7 +61,7 @@ My work included:
       "@language": "ja"
     },
     {
-      "@value": "I handled the installation of the video display for the pre-opening exhibition \"Born of the Ground, Drifting Away: Daichi Misaki Exhibition\" at Tsukuba Art Studio Tamiyama, from planning the projector rigging and fabricating its ceiling mount to procuring the hanging hardware and cabling.",
+      "@value": "I handled the installation of the video display for the pre-opening exhibition \"Daichi Misaki Exhibition: Of the Land, Off the Ground\" at Tsukuba Art Studio Tamiyama, from planning the projector rigging and fabricating its ceiling mount to procuring the hanging hardware and cabling.",
       "@language": "en"
     }
   ],
