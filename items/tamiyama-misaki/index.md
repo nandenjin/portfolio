@@ -1,6 +1,6 @@
 <!--
 DRAFT: 公開前に確認すること
-- 書き方は本人の SNS 投稿（X / Facebook / Instagram、2026-12）の「メディア機器の展示施工」に合わせた
+- 書き方は本人の SNS 投稿（X / Facebook / Instagram、2026-12）の「メディア機器の展示施工」に合わせた。展示をすすめる一文は本人の指示で入れていない。投稿へのリンクは Resources に置いた
 - 英語の展覧会名・会場名は、たみやま公式サイト英語版の展覧会ページの表記に合わせた
 - 設営映像のリンクは本人から受け取ったもの（2026-12-06）
 - TODO: サムネイルは YouTube の自動サムネイル（maxresdefault）。表示を確認するか、現場写真に差し替える
@@ -13,7 +13,7 @@ DRAFT: 公開前に確認すること
 
 つくばアートスタジオたみやま プレオープン「地から生まれ、離れて 三崎大地展」で、メディア機器の展示施工を担当しました。
 
-三崎大地は、採集した植物や漂流物などを素材にモビール（動く彫刻）を制作する作家です。本展では、たみやまが位置するつくば市北部を起点に、水田、河川、海へと繋がる水の流れのフィールドワークから生まれた作品が展示されました。展示空間には、モビールの素材を集めるフィールドワークの映像が紗幕に投影されます。プロジェクターの光の軌道上には吊り型のモビールが配置され、光がモビールを照らしてスクリーンに影を落とします。作家によって丁寧に調整された、繊細な展示空間です。
+三崎大地は、採集した植物や漂流物などを素材にモビール（動く彫刻）を制作する作家です。本展では、たみやまが位置するつくば市北部を起点に、水田、河川、海へと繋がる水の流れのフィールドワークから生まれた作品が展示されました。展示空間には、モビールの素材を集めるフィールドワークの映像が紗幕に投影されます。プロジェクターの光の軌道上には吊り型のモビールが配置され、光がモビールを照らしてスクリーンに影を落とします。
 
 担当した内容は以下のとおりです。
 
@@ -29,7 +29,7 @@ DRAFT: 公開前に確認すること
 
 I handled the installation of the media equipment for "Daichi Misaki Exhibition: Of the Land, Off the Ground," a pre-opening exhibition at Tsukuba Art Studio Tamiyama.
 
-Daichi Misaki is an artist who makes mobiles (kinetic sculptures) from collected plants, driftwood and other found materials. The exhibition presented works born from his fieldwork following the flow of water from northern Tsukuba, where Tamiyama is located, through rice paddies and rivers to the sea. In the gallery, footage of the fieldwork in which the artist collects materials for his mobiles is projected onto a gauze screen. Hanging mobiles are placed in the path of the projector's light, so that the light falls on the mobiles and casts their shadows onto the screen. The result is a delicate space, carefully tuned by the artist.
+Daichi Misaki is an artist who makes mobiles (kinetic sculptures) from collected plants, driftwood and other found materials. The exhibition presented works born from his fieldwork following the flow of water from northern Tsukuba, where Tamiyama is located, through rice paddies and rivers to the sea. In the gallery, footage of the fieldwork in which the artist collects materials for his mobiles is projected onto a gauze screen. Hanging mobiles are placed in the path of the projector's light, so that the light falls on the mobiles and casts their shadows onto the screen.
 
 My work included:
 
@@ -51,6 +51,9 @@ My work included:
 
 - [地から生まれ、離れて 三崎大地展 - つくばアートスタジオたみやま](https://tsukuba-tamiyama.jp/events/misaki-20261201-20270111)
 - [Daichi Misaki Exhibition: Of the Land, Off the Ground - Tsukuba Art Studio Tamiyama](https://tsukuba-tamiyama.jp/en/events/misaki-20261201-20270111)
+- [X での告知 / Post on X](https://x.com/nandenjin/status/2129454796558213200)
+- [Facebook での告知 / Post on Facebook](https://www.facebook.com/reel/1472012821090018)
+- [Instagram での告知 / Post on Instagram](https://www.instagram.com/reel/DgmKAuDTZ0H/)
 
 <script type="application/ld+json">
 {
