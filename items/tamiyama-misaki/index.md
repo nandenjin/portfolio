@@ -43,6 +43,8 @@ My work included:
 - Dates: December 1, 2026 – January 11, 2027
 - Venue: 2F Gallery, Tsukuba Art Studio Tamiyama
 
+![](/items/tamiyama-misaki/thumbnail.jpg)
+
 ![](/items/tamiyama-misaki/complete.jpg)
 
 設営の様子 / Installation footage
