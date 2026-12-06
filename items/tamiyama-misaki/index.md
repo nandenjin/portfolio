@@ -3,7 +3,7 @@ DRAFT: 公開前に確認すること
 - 書き方は本人の SNS 投稿（X / Facebook / Instagram、2026-12）の「メディア機器の展示施工」に合わせた。展示をすすめる一文は本人の指示で入れていない。展覧会ページは本文内のリンク、投稿へのリンクは文末に添えた
 - 英語の展覧会名・会場名は、たみやま公式サイト英語版の展覧会ページの表記に合わせた
 - 設営映像のリンクは本人から受け取ったもの（2026-12-06）
-- サムネイル（thumbnail.jpg）は、本人の Instagram 投稿のスクリーンショットから映像部分を切り出したもの。可能なら動画から書き出した静止画に差し替える
+- 画像は設営映像から書き出したコマ（thumbnail.jpg: 設営中 13.0秒、complete.jpg: 完成時 22.3秒）
 - TODO: 設営写真（天吊り台座、吊り元、投影の様子など）を追加する
 - TODO: 投影に使ったプロジェクターや再生機器・音響の最終構成を確認して、担当内容の書き方を調整する
 - TODO: クレジット（主催、設営スタッフ、映像の撮影）を記載するか決める
@@ -42,6 +42,8 @@ My work included:
 
 - Dates: December 1, 2026 – January 11, 2027
 - Venue: 2F Gallery, Tsukuba Art Studio Tamiyama
+
+![](/items/tamiyama-misaki/complete.jpg)
 
 設営の様子 / Installation footage
 
@@ -89,7 +91,8 @@ My work included:
     "exhibition"
   ],
   "image": [
-    "/items/tamiyama-misaki/thumbnail.jpg"
+    "/items/tamiyama-misaki/thumbnail.jpg",
+    "/items/tamiyama-misaki/complete.jpg"
   ],
   "url": "/items/tamiyama-misaki/index.md",
   "mainEntityOfPage": "/items/tamiyama-misaki/index.md",
@@ -97,6 +100,10 @@ My work included:
     {
       "@type": "Thing",
       "url": "/items/tamiyama-misaki/thumbnail.jpg"
+    },
+    {
+      "@type": "Thing",
+      "url": "/items/tamiyama-misaki/complete.jpg"
     }
   ]
 }
