@@ -12,7 +12,7 @@
     "clean": "rm -rf dist/ src/content.gen.ts"
   },
   "dependencies": {
-    "hono": "4.13.16"
+    "hono": "4.13.26"
   },
   "devDependencies": {
     "@types/markdown-it": "14.2.0",
